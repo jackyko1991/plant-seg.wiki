@@ -1,2 +1,4 @@
 - [[Home]]
  - [[Data Processing]]
+ - [[CNN-Predictions]]
+ - [[Segmentation]]
