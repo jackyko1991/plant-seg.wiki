@@ -1,4 +1,4 @@
-- [[PlantSeg Introduction]]
+- [[Home]]
  - [[Data Processing]]
  - [[CNN-Predictions]]
  - [[Segmentation]]
