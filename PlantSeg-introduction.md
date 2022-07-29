@@ -2,7 +2,7 @@ PlantSeg is a tool for 3D and 2D segmentation. The methods used are very generic
 for any type of instance segmentation workflow, but they are tuned towards cell segmentation in plant tissue.
  The tools is fundamentally composed of two main steps. 
 
-![alt text](./images/main_figure.png)
+![alt text](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/images/main_figure.png)
 
 * ***Cell boundary predictions***: Where a convolutional neural network is used to extract a 
 voxel wise boundary classification. The neural network is capable of filtering out very different types/intensity of 
@@ -13,7 +13,7 @@ segmentation. We implemented 4 different algorithms for segmentation, each with 
  This type of approach is especially well suited for segmentation of densely packed cell.
 
 For a complete description of the methods used please check out our 
-[manuscript](https://www.biorxiv.org/content/10.1101/2020.01.17.910562v1). 
+[manuscript](https://elifesciences.org/articles/57613). 
 
 # PlantSeg from GUI
 The graphical user interface is the easiest way to configure and run PlantSeg. 
@@ -21,7 +21,7 @@ Currently the GUI does not allow to visualize or interact with the data.
 We recommend using [MorphographX](https://www.mpipz.mpg.de/MorphoGraphX) or 
 [Fiji](https://fiji.sc/) in order to assert the success and quality of the pipeline results.
 
-![alt text](./images/plantseg_overview.png)
+![alt text](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/images/plantseg_overview.png)
 
 ### File Browser Widget
 The file browser can be used to select the input files for the pipeline. 
@@ -32,9 +32,9 @@ If a directory is selected PlantSeg will run on all compatible files inside the 
 The central panel of PlantSeg (C) is the core of the pipeline configuration.
 It can be used for customizing and tuning the pipeline accordingly to the data at hand. 
 Detailed information for each stage can be found at:
-* [Data-Processing](Data-Processing.md)
-* [CNN-Predictions](Predictions.md)
-* [Segmentation](Segmentation.md)
+* [Data-Processing](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Data-Processing.md)
+* [CNN-Predictions](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Predictions.md)
+* [Segmentation](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Segmentation.md)
 
 Any of the above widgets can be run singularly or in sequence (left to right). The order of execution can not be 
 modified.
@@ -187,7 +187,7 @@ segmentation_postprocessing:
   # spline order for rescaling (keep 0 for segmentation post processing
   order: 0
 ```
-This configuration can be found at [config.yaml](examples/config.yaml).
+This configuration can be found at [config.yaml](https://github.com/hci-unihd/plant-seg/blob/master/examples/config.yaml).
 
 ### Pipeline Usage (command line)
 In order to start PlantSeg from command line:   
