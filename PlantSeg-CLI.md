@@ -1,4 +1,4 @@
-# PlantSeg from configuration file
+## PlantSeg custom configuration file
 This modality of using PlantSeg is particularly suited for high throughput processing and for running
 PlantSeg on a remote server. 
 In order to use PlantSeg from command line mode, you will need to create a configuration file using a normal text editor
@@ -107,7 +107,6 @@ plantseg --config CONFIG_PATH
 ```
 where `CONFIG_PATH` is the path to the YAML configuration file.
 
-## Results
 ### Results
 
 The results are stored together with the source input files inside a nested directory structure. 
