@@ -1,4 +1,4 @@
-# PlantSeg introduction
+## PlantSeg introduction
 PlantSeg is a tool for 3D and 2D segmentation. The methods used are very generic and can be used 
 for any type of instance segmentation workflow, but they are tuned towards cell segmentation in plant tissue.
  The tools is fundamentally composed of two main steps. 
