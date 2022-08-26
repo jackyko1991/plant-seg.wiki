@@ -1,4 +1,4 @@
-# Home(Home)
+# [Home](Home)
 
 ## [PlantSeg Classic GUI](PlantSeg Classic GUI)
  * [Data Processing](Data Processing)
