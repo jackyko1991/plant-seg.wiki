@@ -106,3 +106,38 @@ then, one can just start the pipeline with
 plantseg --config CONFIG_PATH
 ```
 where `CONFIG_PATH` is the path to the YAML configuration file.
+
+## Results
+### Results
+
+The results are stored together with the source input files inside a nested directory structure. 
+As example, if we want to run PlantSeg inside a directory with 2 stacks, we will obtain the following
+outputs:
+```
+/file1.tif
+/file2.tif
+/PreProcesing/
+------------>/file1.h5
+------------>/file1.yaml
+------------>/file2.h5
+------------>/file2.yaml
+------------>/generic_confocal_3d_unet/
+------------------------------------->/file1_predictions.h5
+------------------------------------->/file1_predictions.yaml
+------------------------------------->/file2_predictions.h5
+------------------------------------->/file2_predictions.yaml
+------------------------------------->/GASP/
+------------------------------------------>/file_1_predions_gasp_average.h5
+------------------------------------------>/file_1_predions_gasp_average.yaml
+------------------------------------------>/file_2_predions_gasp_average.h5
+------------------------------------------>/file_2_predions_gasp_average.yaml
+------------------------------------------>/PostProcessing/
+--------------------------------------------------------->/file_1_predions_gasp_average.tiff
+--------------------------------------------------------->/file_1_predions_gasp_average.yaml
+--------------------------------------------------------->/file_2_predions_gasp_average.tiff
+--------------------------------------------------------->/file_2_predions_gasp_average.yaml
+``` 
+The use of this hierarchical directory structure allows PlantSeg to easily find the necessary files and can be used
+to test different combination of segmentation algorithms/parameters minimizing the memory overhead on the disk.  
+For sake of reproducibility, every file is associated with a configuration file ".yaml" that saves all parameters used 
+to produce the result.
