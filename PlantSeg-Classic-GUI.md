@@ -15,9 +15,9 @@ If a directory is selected PlantSeg will run on all compatible files inside the 
 The central panel of PlantSeg (C) is the core of the pipeline configuration.
 It can be used for customizing and tuning the pipeline accordingly to the data at hand. 
 Detailed information for each stage can be found at:
-* [Data-Processing](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Data-Processing.md)
-* [CNN-Predictions](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Predictions.md)
-* [Segmentation](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Segmentation.md)
+* [Data-Processing](https://github.com/hci-unihd/plant-seg/wiki/Classic-Data-Processing)
+* [CNN-Predictions](https://github.com/hci-unihd/plant-seg/wiki/CNN-Predictions)
+* [Segmentation](https://github.com/hci-unihd/plant-seg/wiki/Segmentation)
 
 Any of the above widgets can be run singularly or in sequence (left to right). The order of execution can not be 
 modified.
