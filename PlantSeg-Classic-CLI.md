@@ -1,35 +1,35 @@
 ### Guide to Custom Configuration File
 The configuration file defines all the operations in our pipeline together with the data to be processed.
-Please refer to [config.yaml](examples/config.yaml) for a sample configuration of the pipeline and detailed explanation
-of all of the parameters.
+Please refer to [config.yaml](examples/config.yaml) for a sample pipeline configuration and a detailed explanation
+of all parameters.
 
-Some key design choices:
+### Main Keys/Steps 
 * `path` attribute: is used to define either the file to process or the directory containing the data.
-* `preprocessing` attribute: contains a simple set of possible operations one would need to run on their own data before calling the neural network. 
-If data is ready for neural network processing either delete the entire section or set `state: False` in order to skip this step.
+* `preprocessing` attribute: contains a simple set of possible operations one would need to run on their data before calling the neural network. 
+This step can be skipped if data is ready for neural network processing.
 Detailed instructions can be found at [Data Processing](https://github.com/hci-unihd/plant-seg/wiki/Data-Processing).
-* `cnn_prediction` attribute: contains all parameters relevant for predicting with neural network. 
-Description of all pre-trained models provided with the package are described below.
+* `cnn_prediction` attribute: contains all parameters relevant for predicting with a neural network. 
+Description of all pre-trained models provided with the package is described below.
 Detailed instructions can be found at [Predictions](https://github.com/hci-unihd/plant-seg/wiki/Predictions).
-* `segmentation` attribute: contains all parameters needed to run the partitioning algorithm (i.e. final segmentation). 
+* `segmentation` attribute: contains all parameters needed to run the partitioning algorithm (i.e., final Segmentation). 
 Detailed instructions can be found at [Segmentation](https://github.com/hci-unihd/plant-seg/wiki/Segmentation.md).
 
 ### Additional information
 
-The PlantSeg related files (models, configs) will be placed inside your home directory under `~/.plantseg_models`. 
+The PlantSeg-related files (models, configs) will be placed inside your home directory under `~/.plantseg_models`. 
 
-Our pipeline uses the PyTorch library for the CNN predictions. PlantSeg can be run on systems without GPU, however 
-for maximum performance we recommend that the application is run on a machine with a high performance GPU for deep learning.
-If `CUDA_VISIBLE_DEVICES` environment variable is not specified the prediction task will be distributed on all available GPUs.
+Our pipeline uses the PyTorch library for CNN predictions. PlantSeg can be run on systems without GPU, however 
+for maximum performance, we recommend that the application is run on a machine with a high-performance GPU for deep learning.
+If the `CUDA_VISIBLE_DEVICES` environment variable is not specified, the prediction task will be distributed on all available GPUs.
 E.g. run: `CUDA_VISIBLE_DEVICES=0 plantseg --config CONFIG_PATH` to restrict prediction to a given GPU.
 
 ### configuration file example
 This modality of using PlantSeg is particularly suited for high throughput processing and for running
 PlantSeg on a remote server. 
-In order to use PlantSeg from command line mode, you will need to create a configuration file using a normal text editor
- or using the save option of the PlantSeg gui.
+To use PlantSeg from command line mode, you will need to create a configuration file using a standard text editor
+ or using the save option of the PlantSeg GUI.
 
-Here an example configuration:
+Here is an example configuration:
 
 ```
 path: /home/USERNAME/DATA.tiff # Contains the path to the directory or file to process
@@ -121,7 +121,7 @@ segmentation_postprocessing:
 This configuration can be found at [config.yaml](https://github.com/hci-unihd/plant-seg/blob/master/examples/config.yaml).
 
 ### Pipeline Usage (command line)
-In order to start PlantSeg from command line:   
+To start PlantSeg from the command line:   
 First, activate the newly created conda environment with:
 ```bash
 conda activate plant-seg
@@ -130,12 +130,12 @@ then, one can just start the pipeline with
 ```bash
 plantseg --config CONFIG_PATH
 ```
-where `CONFIG_PATH` is the path to the YAML configuration file.
+where `CONFIG_PATH` is the path to a YAML configuration file.
 
 ### Results
 
 The results are stored together with the source input files inside a nested directory structure. 
-As example, if we want to run PlantSeg inside a directory with 2 stacks, we will obtain the following
+As an example, if we want to run PlantSeg inside a directory with two stacks, we will obtain the following
 outputs:
 ```
 /file1.tif
@@ -161,26 +161,26 @@ outputs:
 --------------------------------------------------------->/file_2_predions_gasp_average.tiff
 --------------------------------------------------------->/file_2_predions_gasp_average.yaml
 ``` 
-The use of this hierarchical directory structure allows PlantSeg to easily find the necessary files and can be used
-to test different combination of segmentation algorithms/parameters minimizing the memory overhead on the disk.  
-For sake of reproducibility, every file is associated with a configuration file ".yaml" that saves all parameters used 
+The use of this hierarchical directory structure allows PlantSeg to find the necessary files quickly and can be used
+to test different segmentation algorithms/parameter combinations minimizing the memory overhead on the disk.  
+For the sake of reproducibility, every file is associated with a configuration file ".yaml" that saves all parameters used 
 to produce the result.
 
 ### LiftedMulticut segmentation
 As reported in our [paper](https://elifesciences.org/articles/57613), if one has a nuclei signal imaged together with
-the boundary signal, we could leverage the fact that one cell contains only one nuclei and use the `LiftedMultict` 
+the boundary signal, we could leverage the fact that one cell contains only one nucleus and use the `LiftedMultict` 
 segmentation strategy and obtain improved segmentation.
-We're going to use the _Arabidopsis thaliana_ lateral root as an example. The `LiftedMulticut` strategy consist of running
+We will use the _Arabidopsis thaliana_ lateral root as an example. The `LiftedMulticut` strategy consists of running
 PlantSeg two times:
 1. Using PlantSeg to predict the nuclei probability maps using the `lightsheet_unet_bce_dice_nuclei_ds1x` network.
-In this case only the pre-processing and CNN prediction steps are enabled in the config, see [example config](plantseg/resources/nuclei_predictions_example.yaml).
+In this case, only the pre-processing and CNN prediction steps are enabled in the config. See [example config](plantseg/resources/nuclei_predictions_example.yaml).
 ```bash
 plantseg --config nuclei_predictions_example.yaml 
 ```
-2. Using PlantSeg to segment the input image with `LiftedMulticut` algorithm given the nuclei probability maps from the 1st step.
+2. Using PlantSeg to segment the input image with the `LiftedMulticut` algorithm given the nuclei probability maps from the 1st step.
 See [example config](plantseg/resources/lifted_multicut_example.yaml). The notable difference is that in the `segmentation`
-part of the config we set `name: LiftedMulticut` and the `nuclei_predictions_path` as the path to the directory where the nuclei pmaps
-were saved in step 1. Also make sure that the `path` attribute points to the raw files containing the cell boundary staining (NOT THE NUCLEI).
+part of the config, we set `name: LiftedMulticut` and the `nuclei_predictions_path` as the path to the directory where the nuclei pmaps
+were saved in step 1. Also, make sure that the `path` attribute points to the raw files containing the cell boundary staining (NOT THE NUCLEI).
 ```bash
 plantseg --config lifted_multicut_example.yaml
 ```
