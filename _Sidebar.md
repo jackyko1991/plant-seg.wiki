@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## [PlantSeg Classic GUI](PlantSeg Classic GUI)
+## [PlantSeg Classic GUI](PlantSeg-Classic-GUI)
  * [Data Processing](Data Processing)
  * [CNN-Predictions](CNN-Predictions)
  * [Segmentation](Segmentation)
