@@ -6,6 +6,7 @@
  - [UNet + GASP Workflow](UNet-GASP-Workflow)
  - [Extra-Pred](Extra-Pred)
  - [Extra-Seg](Extra-Seg)
+ - [Headless Batch Processing](Headless-Batch-Processing)
 
 ## [PlantSeg Classic GUI](PlantSeg-Classic-GUI)
  * [Data Processing](Classic-Data-Processing)
