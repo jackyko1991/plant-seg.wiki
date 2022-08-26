@@ -3,7 +3,7 @@
 
 The segmentation widget allows to use very powerful graph partitioning techniques to obtain a segmentation from the
 input stacks. 
-The input of this widget should be the output of the [CNN-predictions widget](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/Predictions.md). 
+The input of this widget should be the output of the [CNN-predictions widget](https://github.com/hci-unihd/plant-seg/wiki/CNN-Predictions). 
 If the boundary prediction staged failed for any reason, a raw image can be used (especially if the cell boundaries are
  very sharp and the noise is low) but this usually does not yields satisfactory results.
 
