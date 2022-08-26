@@ -1,7 +1,7 @@
 # [Home](Home)
 
 ## [PlantSeg Interactive - Napari](Napari)
- - [Main](Main)
+ - [Main](Napari-Main)
  - [Data Processing](Data-Processing)
  - [UNet + GASP Workflow](UNet-GASP-Workflow)
  - [Extra-Pred](Extra-Pred)
