@@ -8,4 +8,4 @@
  - [[Main]]
  - [[Data Processing]]
  - [[UNet + GASP Workflow]]
-## [PlantSeg CLI]
+## [PlantSeg CLI](PlantSeg CLI)
