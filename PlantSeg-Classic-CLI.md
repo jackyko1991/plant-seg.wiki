@@ -1,4 +1,29 @@
-## PlantSeg custom configuration file
+### Guide to Custom Configuration File
+The configuration file defines all the operations in our pipeline together with the data to be processed.
+Please refer to [config.yaml](examples/config.yaml) for a sample configuration of the pipeline and detailed explanation
+of all of the parameters.
+
+Some key design choices:
+* `path` attribute: is used to define either the file to process or the directory containing the data.
+* `preprocessing` attribute: contains a simple set of possible operations one would need to run on their own data before calling the neural network. 
+If data is ready for neural network processing either delete the entire section or set `state: False` in order to skip this step.
+Detailed instructions can be found at [Data Processing](https://github.com/hci-unihd/plant-seg/wiki/Data-Processing).
+* `cnn_prediction` attribute: contains all parameters relevant for predicting with neural network. 
+Description of all pre-trained models provided with the package are described below.
+Detailed instructions can be found at [Predictions](https://github.com/hci-unihd/plant-seg/wiki/Predictions).
+* `segmentation` attribute: contains all parameters needed to run the partitioning algorithm (i.e. final segmentation). 
+Detailed instructions can be found at [Segmentation](https://github.com/hci-unihd/plant-seg/wiki/Segmentation.md).
+
+### Additional information
+
+The PlantSeg related files (models, configs) will be placed inside your home directory under `~/.plantseg_models`. 
+
+Our pipeline uses the PyTorch library for the CNN predictions. PlantSeg can be run on systems without GPU, however 
+for maximum performance we recommend that the application is run on a machine with a high performance GPU for deep learning.
+If `CUDA_VISIBLE_DEVICES` environment variable is not specified the prediction task will be distributed on all available GPUs.
+E.g. run: `CUDA_VISIBLE_DEVICES=0 plantseg --config CONFIG_PATH` to restrict prediction to a given GPU.
+
+### configuration file example
 This modality of using PlantSeg is particularly suited for high throughput processing and for running
 PlantSeg on a remote server. 
 In order to use PlantSeg from command line mode, you will need to create a configuration file using a normal text editor
