@@ -1,8 +1,12 @@
-#PlantSeg from configuration file
-This modality of using PlantSeg is particularly suited for high throughput processing and for running PlantSeg on a remote server. In order to use PlantSeg from command line mode, you will need to create a configuration file using a normal text editor or using the save option of the PlantSeg gui.
+# PlantSeg from configuration file
+This modality of using PlantSeg is particularly suited for high throughput processing and for running
+PlantSeg on a remote server. 
+In order to use PlantSeg from command line mode, you will need to create a configuration file using a normal text editor
+ or using the save option of the PlantSeg gui.
 
 Here an example configuration:
 
+```
 path: /home/USERNAME/DATA.tiff # Contains the path to the directory or file to process
 
 preprocessing:
@@ -88,14 +92,17 @@ segmentation_postprocessing:
   factor: [1, 1, 1]
   # spline order for rescaling (keep 0 for segmentation post processing
   order: 0
+```
 This configuration can be found at [config.yaml](https://github.com/hci-unihd/plant-seg/blob/master/examples/config.yaml).
 
-Pipeline Usage (command line)
-In order to start PlantSeg from command line:
+### Pipeline Usage (command line)
+In order to start PlantSeg from command line:   
 First, activate the newly created conda environment with:
-
+```bash
 conda activate plant-seg
-then, one can just start the pipeline with
-
+```
+then, one can just start the pipeline with  
+```bash
 plantseg --config CONFIG_PATH
-where CONFIG_PATH is the path to the YAML configuration file.
+```
+where `CONFIG_PATH` is the path to the YAML configuration file.
