@@ -3,7 +3,9 @@
 ## [PlantSeg Interactive - Napari](Napari)
  - [Main](Main)
  - [Data Processing](Data-Processing)
- - [UNet + GASP Workflow](Napari-Workflow)
+ - [UNet + GASP Workflow](UNet + GASP Workflow)
+ - [Extra-Pred](Extra-Pred)
+ - [Extra-Seg](Extra-Seg)
 
 ## [PlantSeg Classic GUI](PlantSeg-Classic-GUI)
  * [Data Processing](Classic-Data-Processing)
