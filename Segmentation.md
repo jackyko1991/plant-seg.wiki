@@ -1,5 +1,5 @@
 # Segmentation
-![alt text](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/images/segmentation.png)
+![alt text](https://github.com/hci-unihd/plant-seg/blob/assets/images/segmentation.png)
 
 The segmentation widget allows to use very powerful graph partitioning techniques to obtain a segmentation from the
 input stacks. 

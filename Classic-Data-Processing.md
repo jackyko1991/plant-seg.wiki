@@ -1,4 +1,4 @@
-![alt text](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/images/preprocessing.png) 
+![alt text](https://github.com/hci-unihd/plant-seg/blob/assets/images/preprocessing.png) 
 **PlantSeg** includes basic utilities for data pre-processing and post-processing. 
 
 ## Pre-Processing

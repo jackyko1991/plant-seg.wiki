@@ -3,7 +3,7 @@ PlantSeg is a tool for 3D and 2D segmentation. The methods used are very generic
 for any type of instance segmentation workflow, but they are tuned towards cell segmentation in plant tissue.
  The tools is fundamentally composed of two main steps. 
 
-![alt text](https://github.com/hci-unihd/plant-seg/blob/master/Documentation-GUI/images/main_figure.png)
+![alt text](https://github.com/hci-unihd/plant-seg/blob/assets/images/main_figure.png)
 
 * ***Cell boundary predictions***: Where a convolutional neural network is used to extract a 
 voxel wise boundary classification. The neural network is capable of filtering out very different types/intensity of 
