@@ -3,7 +3,7 @@
 ## [PlantSeg Interactive - Napari](Napari)
  - [Main](Main)
  - [Data Processing](Data-Processing)
- - [UNet + GASP Workflow](UNet + GASP Workflow)
+ - [UNet + GASP Workflow](UNet-GASP-Workflow)
  - [Extra-Pred](Extra-Pred)
  - [Extra-Seg](Extra-Seg)
 
