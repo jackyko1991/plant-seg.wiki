@@ -1,11 +1,10 @@
-# [Home](Home)
+# Home
 
-## PlantSeg Classic GUI
-- [[Home]]
- - [[Data Processing]]
- - [[CNN-Predictions]]
- - [[Segmentation]]
-- [[Napari]]
+## [PlantSeg Classic GUI](Home)
+ * [Data Processing](Data Processing)
+ * [CNN-Predictions](CNN-Predictions)
+ * [Segmentation](Segmentation)
+## [Napari](Napari)
  - [[Main]]
  - [[Data Processing]]
  - [[UNet + GASP Workflow]]
