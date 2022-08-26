@@ -1,4 +1,7 @@
 # [Home](Home)
+[Installation](Installation)
+[Quick Start](Quick-Start)
+[Troubleshooting](Troubleshooting)
 
 ## [PlantSeg Interactive - Napari](Napari)
  - [Main](Napari-Main)
