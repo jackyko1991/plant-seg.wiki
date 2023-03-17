@@ -20,5 +20,5 @@
 
 ## [PlantSeg Python API](PlantSeg-Python-API)
  * [Data Processing](Python-API-Data-Processing)
- * [CNN-Predictions](Python-API-CNN-Predictions.md)
+ * [CNN-Predictions](Python-API-CNN-Predictions)
  * [Segmentation](Python-API-Segmentation)
