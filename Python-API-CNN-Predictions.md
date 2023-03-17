@@ -1,9 +1,9 @@
 # PlantSeg CNN Predictions
 
-In this section we will describe how to use the PlantSeg CNN Predictions widget from the python API.
+In this section we will describe how to use the PlantSeg CNN Predictions workflow from the python API.
 
 ## API-Reference: [plantseg.predictions.functional.predictions](https://github.com/hci-unihd/plant-seg/blob/master/plantseg/predictions/functional/predictions.py)
-* ***unet_predictions:***
+### ***unet_predictions***
 ```python
 def unet_predictions(raw: np.array,
                      model_name: str,
