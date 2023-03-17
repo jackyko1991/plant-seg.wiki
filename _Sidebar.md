@@ -17,3 +17,8 @@
  * [Segmentation](Segmentation)
 
 ## [PlantSeg Classic CLI](PlantSeg-Classic-CLI)
+
+## [PlantSeg Python API](PlantSeg-Python-API)
+ * [Data Processing](Python-API-Data-Processing)
+ * [CNN-Predictions](Python-API-CNN-Predictions.md)
+ * [Segmentation](Python-API-Segmentation)
