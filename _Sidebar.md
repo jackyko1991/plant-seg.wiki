@@ -7,6 +7,7 @@
  - [Main](Napari-Main)
  - [Data Processing](Data-Processing)
  - [UNet + GASP Workflow](UNet-GASP-Workflow)
+ - [UNet Training](UNet-Training)
  - [Extra-Pred](Extra-Pred)
  - [Extra-Seg](Extra-Seg)
  - [Headless Batch Processing](Headless-Batch-Processing)
