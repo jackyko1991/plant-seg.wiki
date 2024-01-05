@@ -2,7 +2,7 @@
 
 In this section we will describe how to use the PlantSeg segmentation workflows from the python API.
 
-## API-Reference: [plantseg.predictions.functional.segmentation](https://github.com/hci-unihd/plant-seg/blob/master/plantseg/segmentation/functional/segmentation.py)
+## API-Reference: [plantseg.segmentation.functional.segmentation](https://github.com/hci-unihd/plant-seg/blob/master/plantseg/segmentation/functional/segmentation.py)
 * ***dt_watershed***
 ```python
 def dt_watershed(boundary_pmaps: np.array,
